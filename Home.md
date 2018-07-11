@@ -1,3 +1,4 @@
 ## 菜鸡工作室
-* 现有成员：Eros、崔明、李晓彤、三角、赵芳源（按首字母排序）
+* 现有成员：Csrsm、Eros、晓彤、三角、芳芳
 * 愿景：边玩边学边赚钱
+![](https://image.baidu.com/search/detail?ct=503316480&z=0&ipn=d&word=newbeelogo&hs=2&pn=0&spn=0&di=113229328740&pi=0&rn=1&tn=baiduimagedetail&is=0%2C0&ie=utf-8&oe=utf-8&cl=2&lm=-1&cs=1295683491%2C731489547&os=1939821708%2C133040270&simid=3366226964%2C179649259&adpicid=0&lpn=0&ln=30&fr=ala&fm=&sme=&cg=&bdtype=0&oriquery=newbeelogo&objurl=http%3A%2F%2Fimg0.pcgames.com.cn%2Fpcgames%2F1607%2F06%2F6224014_5.png&fromurl=ippr_z2C%24qAzdH3FAzdH3Fowg2y57_z%26e3Brv2w4jf_z%26e3Bv54_z%26e3BvgAzdH3FmddAzdH3Fmdd9a89_z%26e3Bip4s%3F_p_p_p%3Da_z%26e3Blcdncc8dcc98b9nd&gsm=0&islist=&querylist=)
