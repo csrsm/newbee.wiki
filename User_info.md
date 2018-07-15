@@ -1,8 +1,8 @@
 CREATE TABLE `user_info` (
-  `id` bigint(20) NOT NULL AUTO_INCREMENT COMMENT '主键',
-  `user_name` varchar(50) DEFAULT ' ' COMMENT '用户名',
-  `user_sex` varchar(50) DEFAULT ' ' COMMENT '用户性别：1：男  2：女',
-  `isMarry` varchar(50) DEFAULT ' ' COMMENT '是否结婚：1：是  2：否',
-  `work_num` varchar(50) DEFAULT ' ' COMMENT '做家务次数',
-  PRIMARY KEY (`id`)
+  `user_id` bigint(20) NOT NULL AUTO_INCREMENT COMMENT '用户表主键',
+  `user_wxid` bigint(20) DEFAULT NULL COMMENT '微信号',
+  `user_name` varchar(300) DEFAULT NULL COMMENT '用户名称',
+  `d_joindate` timestamp NULL DEFAULT NULL ON UPDATE CURRENT_TIMESTAMP COMMENT '加入日期',
+  PRIMARY KEY (`user_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
